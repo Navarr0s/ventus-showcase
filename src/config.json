@@ -1,0 +1,168 @@
+{
+  "version": "3.40.4",
+  "tz": "America/Mazatlan",
+  "days": 7,
+  "refreshHours": 4,
+  "grid": {
+    "lat0": 6.25,
+    "dlat": 1.25,
+    "ny": 23,
+    "lon0": -120,
+    "dlon": 1.25,
+    "nx": 37
+  },
+  "atm": [
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "wind_gusts_10m",
+    "temperature_2m",
+    "pressure_msl",
+    "precipitation",
+    "cloud_cover",
+    "relative_humidity_2m",
+    "cape",
+    "visibility"
+  ],
+  "mar": [
+    "wave_height",
+    "wave_direction",
+    "wave_period",
+    "swell_wave_height",
+    "sea_surface_temperature"
+  ],
+  "point": {
+    "best": [
+      "precipitation_probability",
+      "wind_speed_10m",
+      "wind_direction_10m",
+      "wind_gusts_10m",
+      "temperature_2m",
+      "precipitation",
+      "pressure_msl",
+      "relative_humidity_2m",
+      "cloud_cover",
+      "cape",
+      "visibility",
+      "shortwave_radiation",
+      "direct_radiation",
+      "uv_index",
+      "wet_bulb_temperature_2m",
+      "total_column_integrated_water_vapour",
+      "lifted_index",
+      "convective_inhibition",
+      "freezing_level_height"
+    ],
+    "compare": [
+      "wind_speed_10m",
+      "wind_gusts_10m",
+      "temperature_2m"
+    ],
+    "models": {
+      "gfs": "gfs_seamless",
+      "icon": "icon_seamless",
+      "ecmwf": "ecmwf_ifs025"
+    }
+  },
+  "gfs": {
+    "region": {
+      "lat0": -57,
+      "lat1": 73,
+      "lon0": -172,
+      "lon1": -30
+    },
+    "hours": 168,
+    "step": 3,
+    "q": {
+      "wind_speed_10m": [
+        0,
+        200,
+        1
+      ],
+      "wind_direction_10m": [
+        0,
+        360,
+        1
+      ],
+      "wind_gusts_10m": [
+        0,
+        250,
+        1
+      ],
+      "temperature_2m": [
+        -30,
+        50,
+        1
+      ],
+      "pressure_msl": [
+        870,
+        1060,
+        1
+      ],
+      "precipitation": [
+        0,
+        100,
+        2
+      ],
+      "cloud_cover": [
+        0,
+        100,
+        1
+      ],
+      "relative_humidity_2m": [
+        0,
+        100,
+        1
+      ],
+      "cape": [
+        0,
+        7000,
+        1
+      ],
+      "visibility": [
+        0,
+        24200,
+        2
+      ],
+      "wave_height": [
+        0,
+        16,
+        1
+      ],
+      "wave_direction": [
+        0,
+        360,
+        1
+      ],
+      "wave_period": [
+        0,
+        25,
+        1
+      ],
+      "swell_wave_height": [
+        0,
+        16,
+        1
+      ],
+      "sea_surface_temperature": [
+        -2,
+        38,
+        1
+      ]
+    },
+    "global": [
+      "wind_speed_10m",
+      "wind_direction_10m",
+      "wind_gusts_10m",
+      "temperature_2m",
+      "pressure_msl",
+      "precipitation",
+      "cloud_cover",
+      "relative_humidity_2m",
+      "cape",
+      "visibility",
+      "wave_height",
+      "swell_wave_height",
+      "sea_surface_temperature"
+    ]
+  }
+}
